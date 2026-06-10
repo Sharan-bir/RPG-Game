@@ -1,0 +1,24 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1781062475
+icon.svg::CompressedTexture2D::1526948278586787040::1780936846::1780936883::1::::<><>::
+playground.tscn::PackedScene::2871338038452352871::1781032020::0::1::::<><>::uid://qaiuxrnniy3a::::res://Player/player.tscn<>uid://c82hpa1dfaxec::::res://Tile Maps/ground-01.tscn
+::res://Player/::1781032020
+player.tscn::PackedScene::1123544184935852168::1781032020::0::1::::<><>::res://Player/scripts/player.gd<>uid://dsht6gsqi7la::::res://Player/sprites/PlayerSprite02.png<>res://Player/scripts/player_state_machine.gd<>uid://c3kbkolsqv554::::res://Player/sprites/AttackSprite01.png<>res://Player/scripts/state_idle.gd<>uid://biv6o6b1bnwwq::::res://Player/sprites/Shadow.png<>res://Player/scripts/state_walk.gd<>res://Player/scripts/state_attack.gd<>uid://dr4888hvfek0h::::res://Player/audio/SwordSwoosh.wav
+::res://Player/audio/::1781014389
+SwordSwoosh.wav::AudioStreamWAV::8414403684798922961::1780937136::1781014389::1::::<><>::
+::res://Player/scripts/::1781031684
+player.gd::GDScript::-1::1781014004::0::1::::Player<>CharacterBody2D<>::
+player_state_machine.gd::GDScript::-1::1780981427::0::1::::PlayerStateMachine<>Node<>::
+state.gd::GDScript::-1::1780977936::0::1::::State<>Node<>::
+state_attack.gd::GDScript::-1::1781031684::0::1::::State_Attack<>State<>::
+state_idle.gd::GDScript::-1::1781026073::0::1::::State_Idle<>State<>::
+state_walk.gd::GDScript::-1::1781027741::0::1::::State_Walk<>State<>::
+::res://Player/sprites/::1781014389
+AttackSprite01.png::CompressedTexture2D::6758852094883352761::1780937108::1781014389::1::::<><>::
+ExamplePlayerSprite.png::CompressedTexture2D::6563751775500567748::1780937065::1780938687::1::::<><>::
+PlayerSprite02.png::CompressedTexture2D::248185917852983158::1780937094::1781014389::1::::<><>::
+Shadow.png::CompressedTexture2D::2993192224474897740::1780937112::1781014389::1::::<><>::
+::res://Tile Maps/::1781032020
+ground-01.tscn::PackedScene::7145263252966752918::1781032020::0::1::::<><>::uid://dcpen6wlnv4wk::::res://Tile Maps/sprites/Grass-01.png
+::res://Tile Maps/sprites/::1781006612
+Grass-01.png::CompressedTexture2D::7330873150685667394::1780937089::1781006612::1::::<><>::

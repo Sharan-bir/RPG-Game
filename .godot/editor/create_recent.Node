@@ -1,0 +1,8 @@
+Sprite2D
+AudioStreamPlayer2D
+Node
+AnimationPlayer
+Camera2D
+TileMap
+CollisionShape2D
+CharacterBody2D
