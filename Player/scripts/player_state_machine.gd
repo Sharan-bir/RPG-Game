@@ -37,4 +37,3 @@ func ChangeState(newState : State) -> void:
 	prevState = currentState
 	currentState = newState
 	currentState.Enter()
-

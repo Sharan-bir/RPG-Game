@@ -2,6 +2,8 @@ class_name Player extends CharacterBody2D
 
 var cardinalDirection : Vector2 = Vector2.DOWN
 var direction : Vector2 = Vector2.ZERO
+
+signal DirectionChanged(newDirection : Vector2)
 @onready var state_machine : PlayerStateMachine = $StateMachine
 
 @onready var animation_player : AnimationPlayer = $AnimationPlayer
@@ -34,6 +36,7 @@ func setDirection() -> bool:
 		return false
 	
 	cardinalDirection = newDirection
+	DirectionChanged.emit(newDirection)
 	# for change side like left and right
 	sprite.scale.x = -1 if cardinalDirection == Vector2.LEFT else 1
 	return true

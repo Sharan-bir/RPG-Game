@@ -1,3 +1,12 @@
+res://GeneralNodes/HitBox/hit_box.tscn
+res://GeneralNodes/HitBox/hit_box.gd
+res://GeneralNodes/HurtBox/hurt_box.tscn
+res://GeneralNodes/HurtBox/hurt_box.gd
+res://Props/Plants/plant.tscn
+res://Props/Plants/plant.gd
 res://playground.tscn
 res://Player/player.tscn
 res://Tile Maps/ground-01.tscn
+res://Player/scripts/state_attack.gd
+res://Player/scripts/player_interaction_hosts.gd
+res://Player/scripts/player.gd

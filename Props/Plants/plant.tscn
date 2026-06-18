@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://bh7fs6upw5vw5"]
+
+[ext_resource type="Texture2D" uid="uid://dfho4mh6aownb" path="res://Props/Sprites/Props.png" id="1_732a8"]
+[ext_resource type="Script" path="res://Props/Plants/plant.gd" id="1_nn3cx"]
+[ext_resource type="PackedScene" uid="uid://d2f8jn75wq8xv" path="res://GeneralNodes/HitBox/hit_box.tscn" id="2_pdhy6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ulm0"]
+size = Vector2(24, 16)
+
+[node name="Plant" type="Node2D"]
+script = ExtResource("1_nn3cx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_732a8")
+hframes = 16
+vframes = 3
+
+[node name="HitBox" parent="." instance=ExtResource("2_pdhy6")]
+position = Vector2(0, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+shape = SubResource("RectangleShape2D_4ulm0")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 16
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_4ulm0")
