@@ -1,4 +1,4 @@
-[gd_scene load_steps=31 format=3 uid="uid://qaiuxrnniy3a"]
+[gd_scene load_steps=32 format=3 uid="uid://qaiuxrnniy3a"]
 
 [ext_resource type="Script" path="res://Player/scripts/player.gd" id="1_jqcml"]
 [ext_resource type="Texture2D" uid="uid://dsht6gsqi7la" path="res://Player/sprites/PlayerSprite02.png" id="2_6pyod"]
@@ -11,6 +11,7 @@
 [ext_resource type="AudioStream" uid="uid://dr4888hvfek0h" path="res://Player/audio/SwordSwoosh.wav" id="8_kx47v"]
 [ext_resource type="Script" path="res://Player/scripts/player_interaction_hosts.gd" id="10_lkdeu"]
 [ext_resource type="PackedScene" uid="uid://pu6yr2ht806h" path="res://GeneralNodes/HurtBox/hurt_box.tscn" id="10_lvnyh"]
+[ext_resource type="Script" path="res://Player/scripts/player_camera.gd" id="11_71rcu"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_k0c3c"]
 
@@ -527,6 +528,8 @@ script = ExtResource("6_ft60x")
 attack_sound = ExtResource("8_kx47v")
 
 [node name="Camera2D" type="Camera2D" parent="."]
+editor_draw_limits = true
+script = ExtResource("11_71rcu")
 
 [node name="Audio" type="Node" parent="."]
 

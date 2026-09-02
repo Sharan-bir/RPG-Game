@@ -1,6 +1,10 @@
-res://Tile Maps/ground-01.tscn
 res://playground.tscn
 res://Player/player.tscn
+res://Tile Maps/ground-01.tscn
 res://GeneralNodes/HitBox/hit_box.tscn
 res://GeneralNodes/HurtBox/hurt_box.tscn
 res://Props/Plants/plant.tscn
+res://Player/scripts/player_camera.gd
+res://00_Globals/global_level_manager.gd
+res://Tile Maps/grass-01.tscn
+res://Tile Maps/level_tilemap.gd
