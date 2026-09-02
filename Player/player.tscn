@@ -234,6 +234,9 @@ _data = {
 "no_attack": SubResource("Animation_64f4y")
 }
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_sjxu0"]
+radius = 20.0
+
 [sub_resource type="Animation" id="Animation_6leur"]
 length = 0.001
 tracks/0/type = "value"
@@ -247,6 +250,18 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D/AttackHurtBox:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1, 36)]
 }
 
 [sub_resource type="Animation" id="Animation_pg3yp"]
@@ -264,6 +279,18 @@ tracks/0/keys = {
 "update": 1,
 "values": [21, 22, 23]
 }
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D/AttackHurtBox:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 46), Vector2(0, 46)]
+}
 
 [sub_resource type="Animation" id="Animation_1of54"]
 resource_name = "attack_side"
@@ -280,6 +307,18 @@ tracks/0/keys = {
 "update": 1,
 "values": [27, 28, 29]
 }
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D/AttackHurtBox:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0453, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(17, 17), Vector2(17, 36)]
+}
 
 [sub_resource type="Animation" id="Animation_unxcy"]
 resource_name = "attack_up"
@@ -295,6 +334,18 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 1,
 "values": [24, 25, 26]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D/AttackHurtBox:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 17), Vector2(0, 17)]
 }
 
 [sub_resource type="Animation" id="Animation_oogqe"]
@@ -413,9 +464,6 @@ _data = {
 "walk_up": SubResource("Animation_3nxiv")
 }
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_sjxu0"]
-radius = 20.0
-
 [node name="Player" type="CharacterBody2D"]
 motion_mode = 1
 wall_min_slide_angle = 0.174533
@@ -435,7 +483,7 @@ show_behind_parent = true
 position = Vector2(0, 10)
 texture = ExtResource("3_jdoam")
 hframes = 12
-frame = 11
+frame = 3
 
 [node name="AnimationEffect" type="AnimationPlayer" parent="Sprite2D/AttackEffectSprite"]
 libraries = {
@@ -448,6 +496,17 @@ modulate = Color(0, 0, 0, 0.882353)
 show_behind_parent = true
 position = Vector2(0, 20)
 texture = ExtResource("4_olcn4")
+
+[node name="AttackHurtBox" parent="Sprite2D" instance=ExtResource("10_lvnyh")]
+unique_name_in_owner = true
+position = Vector2(-1, 36)
+collision_mask = 256
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/AttackHurtBox"]
+position = Vector2(0, -29)
+shape = SubResource("CircleShape2D_sjxu0")
+debug_color = Color(0.992157, 0, 0.247059, 0.419608)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 libraries = {
@@ -476,12 +535,3 @@ max_polyphony = 4
 
 [node name="Interactions" type="Node2D" parent="."]
 script = ExtResource("10_lkdeu")
-
-[node name="HurtBox" parent="Interactions" instance=ExtResource("10_lvnyh")]
-position = Vector2(-1, 36)
-collision_mask = 256
-monitoring = false
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Interactions/HurtBox"]
-shape = SubResource("CircleShape2D_sjxu0")
-debug_color = Color(0.992157, 0, 0.247059, 0.419608)

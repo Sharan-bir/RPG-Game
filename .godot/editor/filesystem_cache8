@@ -1,23 +1,24 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1781631333
+::res://::1788322040
 icon.svg::CompressedTexture2D::1526948278586787040::1780936846::1780936883::1::::<><>::
-playground.tscn::PackedScene::2871338038452352871::1781117696::0::1::::<><>::uid://qaiuxrnniy3a::::res://Player/player.tscn<>uid://c82hpa1dfaxec::::res://Tile Maps/ground-01.tscn
+playground.tscn::PackedScene::2871338038452352871::1788284122::0::1::::<><>::uid://qaiuxrnniy3a::::res://Player/player.tscn<>uid://c82hpa1dfaxec::::res://Tile Maps/ground-01.tscn<>uid://bh7fs6upw5vw5::::res://Props/Plants/plant.tscn
 ::res://GeneralNodes/::1781630309
-::res://GeneralNodes/HitBox/::1781630790
+::res://GeneralNodes/HitBox/::1788284122
 hit_box.gd::GDScript::-1::1781630261::0::1::::HitBox<>Area2D<>::
-hit_box.tscn::PackedScene::9066703184613336903::1781630790::0::1::::<><>::res://GeneralNodes/HitBox/hit_box.gd
-::res://GeneralNodes/HurtBox/::1781631192
+hit_box.tscn::PackedScene::9066703184613336903::1788284122::0::1::::<><>::res://GeneralNodes/HitBox/hit_box.gd
+::res://GeneralNodes/HurtBox/::1788284122
 hurt_box.gd::GDScript::-1::1781631192::0::1::::HurtBox<>Area2D<>::
-hurt_box.tscn::PackedScene::1096046230432596193::1781631192::0::1::::<><>::res://GeneralNodes/HurtBox/hurt_box.gd
-::res://Player/::1781443356
-player.tscn::PackedScene::1123544184935852168::1781443356::0::1::::<><>::res://Player/scripts/player.gd<>uid://dsht6gsqi7la::::res://Player/sprites/PlayerSprite02.png<>res://Player/scripts/player_state_machine.gd<>uid://c3kbkolsqv554::::res://Player/sprites/AttackSprite01.png<>res://Player/scripts/state_idle.gd<>uid://biv6o6b1bnwwq::::res://Player/sprites/Shadow.png<>res://Player/scripts/state_walk.gd<>res://Player/scripts/state_attack.gd<>uid://dr4888hvfek0h::::res://Player/audio/SwordSwoosh.wav
+hurt_box.tscn::PackedScene::1096046230432596193::1788284122::0::1::::<><>::res://GeneralNodes/HurtBox/hurt_box.gd
+::res://Player/::1788284122
+player.tscn::PackedScene::1123544184935852168::1788284122::0::1::::<><>::res://Player/scripts/player.gd<>uid://dsht6gsqi7la::::res://Player/sprites/PlayerSprite02.png<>res://Player/scripts/player_state_machine.gd<>uid://c3kbkolsqv554::::res://Player/sprites/AttackSprite01.png<>res://Player/scripts/state_idle.gd<>uid://biv6o6b1bnwwq::::res://Player/sprites/Shadow.png<>res://Player/scripts/state_walk.gd<>res://Player/scripts/state_attack.gd<>uid://dr4888hvfek0h::::res://Player/audio/SwordSwoosh.wav<>res://Player/scripts/player_interaction_hosts.gd<>uid://pu6yr2ht806h::::res://GeneralNodes/HurtBox/hurt_box.tscn
 ::res://Player/audio/::1781014389
 SwordSwoosh.wav::AudioStreamWAV::8414403684798922961::1780937136::1781014389::1::::<><>::
-::res://Player/scripts/::1781449516
-player.gd::GDScript::-1::1781014004::0::1::::Player<>CharacterBody2D<>::
+::res://Player/scripts/::1788283079
+player.gd::GDScript::-1::1788283079::0::1::::Player<>CharacterBody2D<>::
+player_interaction_hosts.gd::GDScript::-1::1781634521::0::1::::PlayerInteractionHosts<>Node2D<>::
 player_state_machine.gd::GDScript::-1::1781449516::0::1::::PlayerStateMachine<>Node<>::
 state.gd::GDScript::-1::1781443356::0::1::::State<>Node<>::
-state_attack.gd::GDScript::-1::1781031684::0::1::::State_Attack<>State<>::
+state_attack.gd::GDScript::-1::1782398058::0::1::::State_Attack<>State<>::
 state_idle.gd::GDScript::-1::1781026073::0::1::::State_Idle<>State<>::
 state_walk.gd::GDScript::-1::1781027741::0::1::::State_Walk<>State<>::
 ::res://Player/sprites/::1781014389
@@ -26,10 +27,12 @@ ExamplePlayerSprite.png::CompressedTexture2D::6563751775500567748::1780937065::1
 PlayerSprite02.png::CompressedTexture2D::248185917852983158::1780937094::1781014389::1::::<><>::
 Shadow.png::CompressedTexture2D::2993192224474897740::1780937112::1781014389::1::::<><>::
 ::res://Props/::1781631388
-::res://Props/Plants/::1781631388
-::res://Props/Sprites/::1781631427
+::res://Props/Plants/::1788284122
+plant.gd::GDScript::-1::1781632351::0::1::::Plant<>Node2D<>::
+plant.tscn::PackedScene::2944140066375438734::1788284122::0::1::::<><>::uid://dfho4mh6aownb::::res://Props/Sprites/Props.png<>res://Props/Plants/plant.gd<>uid://d2f8jn75wq8xv::::res://GeneralNodes/HitBox/hit_box.tscn
+::res://Props/Sprites/::1781631479
 Props.png::CompressedTexture2D::7525559381972762915::1780937145::1781631479::1::::<><>::
-::res://Tile Maps/::1781117696
-ground-01.tscn::PackedScene::7145263252966752918::1781117696::0::1::::<><>::uid://dcpen6wlnv4wk::::res://Tile Maps/sprites/Grass-01.png
+::res://Tile Maps/::1788284122
+ground-01.tscn::PackedScene::7145263252966752918::1788284122::0::1::::<><>::uid://dcpen6wlnv4wk::::res://Tile Maps/sprites/Grass-01.png
 ::res://Tile Maps/sprites/::1781006612
 Grass-01.png::CompressedTexture2D::7330873150685667394::1780937089::1781006612::1::::<><>::

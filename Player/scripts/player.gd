@@ -2,6 +2,7 @@ class_name Player extends CharacterBody2D
 
 var cardinalDirection : Vector2 = Vector2.DOWN
 var direction : Vector2 = Vector2.ZERO
+const DIR_4 = [Vector2.RIGHT, Vector2.DOWN, Vector2.LEFT, Vector2.UP]
 
 signal DirectionChanged(newDirection : Vector2)
 @onready var state_machine : PlayerStateMachine = $StateMachine
@@ -22,17 +23,13 @@ func _physics_process(delta):
 	move_and_slide()
 
 func setDirection() -> bool:
-	var newDirection :Vector2 = cardinalDirection
 	if direction == Vector2.ZERO:
 		return false
 	
-	if direction.y == 0:
-		newDirection = Vector2.LEFT if direction.x < 0 else Vector2.RIGHT
+	var directionID : int = int( round((direction + cardinalDirection * 0.1).angle() / TAU * DIR_4.size()) )
+	var newDirection = DIR_4[directionID]
 	
-	if direction.x == 0:
-		newDirection = Vector2.UP if direction.y < 0 else Vector2.DOWN
-	
-	if cardinalDirection == newDirection:
+	if newDirection == cardinalDirection:
 		return false
 	
 	cardinalDirection = newDirection
